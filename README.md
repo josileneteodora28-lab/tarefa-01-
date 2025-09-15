@@ -1,1 +1,2 @@
 # tarefa-01-
+aprendemos que o EC2 é como um computador alugado na nuvem,para rodar sites e sistemas:o AMAZON S3 funciona como um HD gigante online para guardar arquivos de forma segura, e o AWS Lambda permite execultar códigos automaticamente sem precisar de servidor , só quando um evento acontece.juntos , esses serviços se completam: exemplo , um site pode rodar no EC2 , salvar imagens no S3 e usar o lambda para processar essas imagens de forma automatica.
